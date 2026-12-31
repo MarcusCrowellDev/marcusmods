@@ -1,0 +1,8 @@
+# Text files: LF in the repo and in the working folder. Claude's Write and Edit tools
+# write LF, and Node and the plugin tooling expect it.
+# Binary files are detected automatically and left alone.
+* text=auto eol=lf
+
+# Windows batch files need CRLF.
+*.bat    text eol=crlf
+*.cmd    text eol=crlf

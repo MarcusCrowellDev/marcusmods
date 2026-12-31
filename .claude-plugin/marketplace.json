@@ -1,0 +1,40 @@
+{
+  "name": "marcusmods",
+  "owner": {
+    "name": "Marcus G Crowell",
+    "url": "https://github.com/MarcusCrowellDev"
+  },
+  "description": "Mods for Claude Code: themes, a live dashboard, and what your prompt cache costs",
+  "plugins": [
+    {
+      "name": "theme-hub",
+      "displayName": "Theme Hub",
+      "description": "17 themes for the Claude Code desktop app and terminal, and Claude makes you a new one when you say what to change",
+      "category": "Themes",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/MarcusCrowellDev/claude-theme-hub.git"
+      }
+    },
+    {
+      "name": "holodeck",
+      "displayName": "Holodeck",
+      "description": "A live dashboard beside your conversation: context, cost, usage limits, permission checks and every subagent",
+      "category": "Dashboards",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/MarcusCrowellDev/claude-holodeck.git"
+      }
+    },
+    {
+      "name": "bck",
+      "displayName": "BCK: Brother's Cache Keeper",
+      "description": "What every turn cost and how long your prompt cache stays warm, with a warmer that can renew it while you are away",
+      "category": "Dashboards",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/MarcusCrowellDev/claude-bck.git"
+      }
+    }
+  ]
+}
