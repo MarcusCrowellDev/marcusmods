@@ -48,8 +48,8 @@ What every turn cost, and how long your prompt cache stays warm. If you step awa
 | Holodeck | 2.1.311 or later |
 | BCK | 2.1.341 or later |
 
-- **Tested on Windows.** They should run on macOS and Linux as they are, but nobody has tried it yet.
-- **Mods aren't sandboxed.** They run inside Claude Code with your permissions. Each mod's page says what it can reach.
+- **Tested by hand on Windows.** On macOS and Linux the automated tests pass, but nobody has checked how the mods look there yet.
+- **Mods aren't sandboxed.** They run inside Claude Code with your permissions. Each mod's page says what it can reach, and explains the warning that an install can print.
 - **Updates** don't come by themselves unless you turn on auto-update for `marcusmods`, under **Marketplaces** in `/plugin`.
 - **Something wrong, or an idea?** Open an issue in that mod's own repository.
 
